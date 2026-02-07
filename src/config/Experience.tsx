@@ -1,16 +1,9 @@
 import AWS from '@/components/technologies/AWS';
-import BootStrap from '@/components/technologies/BootStrap';
 import Bun from '@/components/technologies/Bun';
-import CSS from '@/components/technologies/CSS';
 import ExpressJs from '@/components/technologies/ExpressJs';
 import Figma from '@/components/technologies/Figma';
-import Html from '@/components/technologies/Html';
-import JavaScript from '@/components/technologies/JavaScript';
 import Keras from '@/components/technologies/Keras';
 import MongoDB from '@/components/technologies/MongoDB';
-import NestJs from '@/components/technologies/NestJs';
-import NextJs from '@/components/technologies/NextJs';
-import NodeJs from '@/components/technologies/NodeJs';
 import NumPy from '@/components/technologies/NumPy';
 import Pandas from '@/components/technologies/Pandas';
 import PostgreSQL from '@/components/technologies/PostgreSQL';
@@ -19,9 +12,7 @@ import Prisma from '@/components/technologies/Prisma';
 import PyTorch from '@/components/technologies/PyTorch';
 import ReactIcon from '@/components/technologies/ReactIcon';
 import ScikitLearn from '@/components/technologies/ScikitLearn';
-import TailwindCss from '@/components/technologies/TailwindCss';
 import TensorFlow from '@/components/technologies/TensorFlow';
-import TypeScript from '@/components/technologies/TypeScript';
 import Vercel from '@/components/technologies/Vercel';
 
 export interface Technology {
